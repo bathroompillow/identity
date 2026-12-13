@@ -36,7 +36,7 @@ if [ "$body_sha" != "$recorded_sha" ]; then
   echo "  retyped:  $body_sha" >&2
   echo "  The sheet is corrupt, substituted, or you have confused two sheets." >&2
   echo "  Look at the sheet by eye before concluding; if genuinely unreadable," >&2
-  echo "  see OPERATIONS.txt section 8.1." >&2
+  echo "  see OPERATIONS.md section 8.1." >&2
   exit 1
 fi
 echo "  digest: OK"
