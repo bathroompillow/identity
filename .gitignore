@@ -1,0 +1,5 @@
+*.enc.pem
+*.pem.tmp
+work/
+sheet-digests.txt
+*.rej
